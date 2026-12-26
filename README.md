@@ -20,4 +20,4 @@ Doble clic a `servir.cmd` (levanta `http://127.0.0.1:4180/`) o abre `index.html`
 
 ## Créditos fotográficos
 
-Rawpixel (CC0), Candace McDaniel & Nick Demou / StockSnap (CC0), Pittigrilli & geehairimages / Wikimedia Commons (CC BY-SA 4.0 / CC BY 2.0).
+Rawpixel (CC0), Candace McDaniel, Nick Demou & Robin Vanden Berghe / StockSnap (CC0), Pittigrilli & geehairimages / Wikimedia Commons (CC BY-SA 4.0 / CC BY 2.0), MartinThoma / Wikimedia Commons (CC0).
