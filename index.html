@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>NAVAJA &amp; LINO — Peluquería de Autor, Color Botánico &amp; Corte en Seco</title>
+  <meta name="description" content="Estudio de peluquería y diseño capilar en la Colonia Juárez. Corte arquitectónico en seco, coloración sin amoníaco, botánica capilar y citas uno a uno sin espera.">
+  <meta property="og:title" content="NAVAJA &amp; LINO — Peluquería de Autor &amp; Color Botánico">
+  <meta property="og:description" content="Seis sillones con luz natural de norte, acero japonés forjado a mano y fórmulas botánicas sin amoníaco en Havre, Colonia Juárez.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%23171513'/><circle cx='12' cy='16' r='4.2' fill='none' stroke='%23ece5d8' stroke-width='2'/><circle cx='20' cy='16' r='4.2' fill='none' stroke='%23b5492b' stroke-width='2'/></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+
+  <!-- Fraunces (Display Editorial Variable) + Instrument Sans (UI Limpia y Tabular) -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+  <!-- Textura sutil de papel editorial y luz cálida refractada -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--linen"></div>
+    <div class="ambient-orb ambient-orb--sienna"></div>
+    <div class="ambient-orb ambient-orb--walnut"></div>
+  </div>
+
+  <!-- Cursor orgánico de doble capa (solo puntero fino) -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__ring"></div>
+    <div class="cursor__dot"></div>
+  </div>
+
+  <!-- Preloader editorial corto (solo primera visita de la sesión) -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <p class="loader__stat"><span id="loader-count">1</span> de 6 sillones · Luz natural 5,400 K</p>
+      <div class="loader__bar"><span></span></div>
+      <p class="loader__sub">Navaja &amp; Lino · Calle Havre, Col. Juárez</p>
+    </div>
+  </div>
+
+  <!-- Header flotante Liquid Glass con logo geométrico mínimo -->
+  <header class="site-head" id="top">
+    <div class="wrap">
+      <div class="site-head__bar">
+        <a class="brand" href="#top" aria-label="Navaja y Lino, ir al inicio" data-magnetic>
+          <svg class="brand__mark" viewBox="0 0 28 28" width="24" height="24" aria-hidden="true" fill="none">
+            <circle cx="9.5" cy="14" r="5.5" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="18.5" cy="14" r="5.5" stroke="var(--c-accent)" stroke-width="1.8"/>
+            <line x1="14" y1="5" x2="14" y2="23" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          <span class="brand__name">NAVAJA &amp; LINO</span>
+          <span class="brand__tag">Estudio Capilar</span>
+        </a>
+
+        <nav class="nav" aria-label="Principal">
+          <a href="#especialidades" data-magnetic>Especialidades</a>
+          <a href="#servicios" data-magnetic>Tarifas</a>
+          <a href="#protocolo" data-magnetic>La Sesión</a>
+          <a href="#diagnostico" data-magnetic>Diagnóstico</a>
+          <a href="#estudio" data-magnetic>El Estudio</a>
+          <a href="#agenda" data-magnetic>Agendar</a>
+        </nav>
+
+        <div class="site-head__actions">
+          <span class="status-pill" data-assumed="horario">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            Mar–Sáb · 10:00 a 20:00
+          </span>
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menú de navegación">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menú móvil accesible -->
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <nav class="mobile-drawer__nav" aria-label="Móvil">
+          <a href="#especialidades">Especialidades en Sillón</a>
+          <a href="#servicios">Carta de Servicios y Tarifas</a>
+          <a href="#protocolo">Protocolo de 60 Minutos</a>
+          <a href="#diagnostico">Diagnóstico Capilar en Vivo</a>
+          <a href="#estudio">El Estudio en la Juárez</a>
+          <a href="#agenda">Ubicación y Citas</a>
+          <a class="btn btn--primary mobile-drawer__cta" href="#agenda-card" data-wa-trigger="Menú móvil">
+            Agendar cita por WhatsApp
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. HERO (Taste-skill: categoría clara + hecho concreto en pantalla 1 + fotografía real de stock + recorte real de tijeras japonesas) -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="hero__notice glass-sheen" data-hero-fade>
+            <span class="hero__notice-dot" aria-hidden="true"></span>
+            <span>Calle Havre, Colonia Juárez · Seis sillones con atención uno a uno</span>
+          </p>
+
+          <h1 class="hero__title">
+            <span class="line"><span data-hero-line>Peluquería de autor,</span></span>
+            <span class="line"><span data-hero-line><em>corte en seco</em></span></span>
+            <span class="line"><span data-hero-line>y color sin amoníaco.</span></span>
+          </h1>
+
+          <p class="hero__lead" data-hero-fade>
+            Diseñamos cortes que respetan tu caída natural para que peinarte en casa tome cinco minutos. Trabajamos sin prisas de fábrica, bajo luz de ventanal y con aceites botánicos prensados en frío.
+          </p>
+
+          <div class="hero__cta" data-hero-fade>
+            <a class="btn btn--primary" href="#diagnostico" data-magnetic>Calcular mi servicio ideal</a>
+            <a class="btn btn--glass glass-sheen" href="#agenda-card" data-wa-trigger="Hero principal" data-magnetic>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="3"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8" y1="2" x2="8" y2="6"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+              </svg>
+              <span>Reservar sillón hoy</span>
+            </a>
+          </div>
+
+          <dl class="hero__specs" data-hero-fade>
+            <div class="spec-card glass-panel glass-sheen">
+              <dt class="spec-card__label">Tiempo por cita</dt>
+              <dd class="spec-card__value">60 a 90 min dedicados solo a ti</dd>
+            </div>
+            <div class="spec-card glass-panel glass-sheen">
+              <dt class="spec-card__label">Química limpia</dt>
+              <dd class="spec-card__value" id="hero-formula-note">0% Amoníaco · Óleos de argán y jojoba</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__media" data-hero-fade>
+          <div class="hero-stage">
+            <!-- Sello tipográfico pequeño que gira con el scroll -->
+            <svg class="seal-spin" viewBox="0 0 200 200" width="132" height="132" aria-hidden="true">
+              <defs>
+                <path id="sealPath" d="M 100, 100 m -74, 0 a 74,74 0 1,1 148,0 a 74,74 0 1,1 -148,0" />
+              </defs>
+              <text font-size="11.2" font-weight="600" letter-spacing="3.2" fill="currentColor">
+                <textPath href="#sealPath">NAVAJA &amp; LINO · CORTE ARQUITECTÓNICO · JUÁREZ · </textPath>
+              </text>
+              <circle cx="100" cy="100" r="3.5" fill="currentColor"/>
+            </svg>
+
+            <div class="hero-photo-frame glass-panel glass-sheen" data-tilt>
+              <div class="hero-photo-frame__img-wrap" data-develop>
+                <img
+                  src="./assets/images/hero-precision-cut.webp"
+                  alt="Estilista realizando un corte de precisión con peine blanco y tijeras de acero sobre cabello oscuro"
+                  width="1024"
+                  height="683"
+                  fetchpriority="high"
+                >
+              </div>
+              <div class="hero-photo-frame__bar">
+                <div>
+                  <span class="hero-photo-frame__kicker">Sillón 02 · Sección limpia a 45°</span>
+                  <strong>Corte de Estructura &amp; Caída Natural</strong>
+                </div>
+                <span class="hero-photo-frame__pill" data-assumed="precio">60 min</span>
+              </div>
+            </div>
+
+            <!-- Recorte fotográfico real (PNG/WebP sin fondo extraído con rembg, cero dibujos caseros) -->
+            <div class="hero-floating-cutout glass-panel glass-sheen" data-parallax-y="-26" aria-hidden="true">
+              <img src="./assets/images/shears-cutout.webp" alt="" width="152" height="54">
+              <div>
+                <span>Acero Cobalto VG-10</span>
+                <strong>Filo Navaja en Seco</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. BENTO EDITORIAL DE ESPECIALIDADES (21st.dev Asymmetric Bento en Desktop + Riel táctil Nike/Adidas en Móvil) -->
+    <section class="section" id="especialidades">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 class="section-title" data-reveal>Tres trabajos que definen la casa</h2>
+          <p class="section-subtitle" data-reveal>
+            Toca cualquier servicio para sumarlo a tu solicitud de cita directa por WhatsApp.
+          </p>
+        </div>
+
+        <div class="product-rail bento-rail" aria-label="Especialidades principales">
+          <!-- Tarjeta 1: Corte Escultural -->
+          <article class="product-card product-card--featured glass-panel glass-sheen" data-tilt data-reveal data-order-item="Corte Escultural & Secado ($780)">
+            <div class="product-card__media" data-develop>
+              <img
+                src="./assets/images/macro-platinum-cut.webp"
+                alt="Primer plano de manos de estilista texturizando cabello rubio platinado con tijeras y peine de carbono"
+                width="800"
+                height="1200"
+                loading="lazy"
+              >
+              <span class="product-card__badge">60 min · Diagnóstico + Lavado</span>
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__row">
+                <h3>Corte Escultural &amp; Textura</h3>
+                <span class="product-card__price" data-assumed="precio">$780</span>
+              </div>
+              <p>Esculpimos la estructura en húmedo y afinamos el peso en seco para respetar remolinos, ondas y volumen propio sin depender de la plancha.</p>
+              <button type="button" class="product-card__add">+ Incluir en mi cita</button>
+            </div>
+          </article>
+
+          <!-- Tarjeta 2: Gloss Botánico -->
+          <article class="product-card glass-panel glass-sheen" data-tilt data-reveal data-order-item="Baño de Brillo & Óleo Botánico ($1,150)">
+            <div class="product-card__media" data-develop>
+              <img
+                src="./assets/images/botanical-oil-gloss.webp"
+                alt="Aplicación con gotero de suero y aceite botánico dorado sobre una mecha de cabello rubio sano"
+                width="1280"
+                height="853"
+                loading="lazy"
+              >
+              <span class="product-card__badge">75 min · Sin amoníaco</span>
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__row">
+                <h3>Gloss Botánico &amp; Sellado</h3>
+                <span class="product-card__price" data-assumed="precio">$1,150</span>
+              </div>
+              <p>Matiz traslúcido de pH ácido con lípidos de argán y semilla de uva que neutraliza tonos oxidados y devuelve espejo a la fibra.</p>
+              <button type="button" class="product-card__add">+ Incluir en mi cita</button>
+            </div>
+          </article>
+
+          <!-- Tarjeta 3: Sastrería Masculina -->
+          <article class="product-card glass-panel glass-sheen" data-tilt data-reveal data-order-item="Sastrería Clásica a Tijera & Barba ($690)">
+            <div class="product-card__media" data-develop>
+              <img
+                src="./assets/images/mens-tailored-cut.webp"
+                alt="Estilista trabajando nuca y laterales a peine y tijera con precisión de barbería clásica"
+                width="960"
+                height="1200"
+                loading="lazy"
+              >
+              <span class="product-card__badge">50 min · Toalla caliente</span>
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__row">
+                <h3>Sastrería a Tijera &amp; Barba</h3>
+                <span class="product-card__price" data-assumed="precio">$690</span>
+              </div>
+              <p>Laterales trabajados cien por ciento a tijera para un crecimiento limpio de seis semanas, perfilado con navaja libre y compresa de cedro.</p>
+              <button type="button" class="product-card__add">+ Incluir en mi cita</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MOMENTO WORD-HIGHLIGHT (Taste-skill statement: lectura pausada palabra por palabra al hacer scroll) -->
+    <section class="section-quote" aria-label="Filosofía del estudio">
+      <div class="wrap">
+        <div class="quote-shell glass-panel glass-sheen">
+          <p class="quote-shell__text" data-word-reveal>
+            Un buen corte no se mide al salir del salón con cepillo recién pasado, sino tres semanas después cuando te levantas, sacudes el cabello con los dedos y cada capa vuelve sola a su lugar.
+          </p>
+          <p class="quote-shell__meta">Cero sobreventa de productos · Retoque de fleco de cortesía entre citas</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CARTA DE SERVICIOS Y TARIFAS CLARAS (Impeccable Craft-Floor: sin eyebrows redundantes, numerales tabulares) -->
+    <section class="section menu-section" id="servicios">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 class="section-title" data-reveal>Tarifas transparentes por sesión</h2>
+          <p class="section-subtitle" data-reveal>
+            Todos nuestros precios incluyen diagnóstico inicial, lavado relajante en cerámica profunda y estilizado final. Sin cargos sorpresa por largo.
+          </p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Categorías de servicios" data-reveal>
+          <button class="menu-tab is-active" role="tab" aria-selected="true" data-filter="all" type="button" data-magnetic>Toda la carta</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-filter="corte" type="button" data-magnetic>Corte &amp; Brushing</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-filter="color" type="button" data-magnetic>Color &amp; Luz</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-filter="botanica" type="button" data-magnetic>Botánica &amp; Barbería</button>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+          <article class="menu-card glass-panel glass-sheen" data-category="corte" data-order-item="Corte de Autor Largo o Midi ($780)" data-reveal>
+            <div class="menu-card__head">
+              <div>
+                <span class="menu-card__tag">60 min · Cabello lacio, ondulado o rizado</span>
+                <h3>Corte de Autor Largo o Midi</h3>
+              </div>
+              <span class="menu-card__price" data-assumed="precio">$780</span>
+            </div>
+            <p>Estudio de facciones y densidad, lavado con masaje craneal, corte estructural y acabado natural con difusor o cepillo redondo.</p>
+          </article>
+
+          <article class="menu-card glass-panel glass-sheen" data-category="corte" data-order-item="Brushing Editorial & Ondas Suaves ($540)" data-reveal>
+            <div class="menu-card__head">
+              <div>
+                <span class="menu-card__tag">45 min · Protección térmica hasta 210°C</span>
+                <h3>Brushing Editorial &amp; Movimiento</h3>
+              </div>
+              <span class="menu-card__price" data-assumed="precio">$540</span>
+            </div>
+            <p>Secado pulido con cepillos térmicos de cerámica e iones para volumen duradero en raíz y puntas flexibles sin rigidez de laca.</p>
+          </article>
+
+          <article class="menu-card glass-panel glass-sheen" data-category="color" data-order-item="Balayage Tridimensional a Mano Alzada ($2,450)" data-reveal>
+            <div class="menu-card__head">
+              <div>
+                <span class="menu-card__tag">150 min · Incluye protector de enlaces</span>
+                <h3>Balayage a Mano Alzada</h3>
+              </div>
+              <span class="menu-card__price" data-assumed="precio">$2,450</span>
+            </div>
+            <p>Iluminación gradual que imita el desgaste natural del sol sin línea de raíz marcada, pensada para espaciar retoques cada cuatro meses.</p>
+          </article>
+
+          <article class="menu-card glass-panel glass-sheen" data-category="color" data-order-item="Color Global & Cobertura Orgánica ($1,480)" data-reveal>
+            <div class="menu-card__head">
+              <div>
+                <span class="menu-card__tag">90 min · Pigmentos sin PPD ni amoníaco</span>
+                <h3>Color Global &amp; Raíz Limpia</h3>
+              </div>
+              <span class="menu-card__price" data-assumed="precio">$1,480</span>
+            </div>
+            <p>Cobertura luminosa de canas o cambio de tono uniforme con base de aceites vegetales que respeta el cuero cabelludo sensible.</p>
+          </article>
+
+          <article class="menu-card glass-panel glass-sheen" data-category="botanica" data-order-item="Terapia Reconstructora de Lípidos ($920)" data-reveal>
+            <div class="menu-card__head">
+              <div>
+                <span class="menu-card__tag">50 min · Vapor de ozono tibio</span>
+                <h3>Reconstrucción de Lípidos &amp; Cuero Cabelludo</h3>
+              </div>
+              <span class="menu-card__price" data-assumed="precio">$920</span>
+            </div>
+            <p>Exfoliación suave de raíz con arcilla blanca seguida de infusión de aminoácidos y aceite de camelia bajo toalla húmeda a 42°C.</p>
+          </article>
+
+          <article class="menu-card glass-panel glass-sheen" data-category="botanica" data-order-item="Ritual de Barba & Toalla de Cedro ($460)" data-reveal>
+            <div class="menu-card__head">
+              <div>
+                <span class="menu-card__tag">35 min · Navaja libre y bálsamo tibio</span>
+                <h3>Ritual de Barba &amp; Compresa de Cedro</h3>
+              </div>
+              <span class="menu-card__price" data-assumed="precio">$460</span>
+            </div>
+            <p>Diseño geométrico de barba según mandíbula, doble toalla al vapor con aceite esencial de cedro e hidratación profunda.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MOMENTO PINNED-CHAPTERS: PROTOCOLO DE SESIÓN DE 60 MINUTOS (Pin en Desktop + Flujo táctil en Móvil, 100% fotografía real) -->
+    <section class="section" id="protocolo" aria-labelledby="protocolo-title">
+      <div class="wrap">
+        <div class="ritual-shell">
+          <div class="ritual-shell__grid">
+            <div class="ritual-shell__copy">
+              <h2 class="ritual-shell__title" id="protocolo-title">Qué ocurre en tus <em>Sesenta Minutos</em></h2>
+              <p class="ritual-shell__intro">
+                Nunca atendemos a dos personas al mismo tiempo. Desliza o toca cada fase para recorrer nuestro protocolo en sillón.
+              </p>
+
+              <ol class="ritual-steps">
+                <li class="ritual-step glass-sheen is-active" data-step="0">
+                  <div class="ritual-step__top">
+                    <span class="ritual-step__badge">Minuto 00 — 15 · Lectura en Seco</span>
+                    <span class="ritual-step__temp">Luz natural 5,400 K</span>
+                  </div>
+                  <h3>Diagnóstico de remolinos, porosidad y rutina</h3>
+                  <p>Observamos tu cabello seco tal como llegas de la calle para entender cómo cae, cuánto tiempo le dedicas en la mañana y qué cortes sí funcionan contigo.</p>
+                </li>
+
+                <li class="ritual-step glass-sheen" data-step="1">
+                  <div class="ritual-step__top">
+                    <span class="ritual-step__badge">Minuto 15 — 35 · Botánica &amp; Lavacabezas</span>
+                    <span class="ritual-step__temp">Agua filtrada 38°C</span>
+                  </div>
+                  <h3>Lavado libre de sulfatos y masaje descontracturante</h3>
+                  <p>Preparamos la hebra con agua suavizada libre de cloro, champú botánico a medida y diez minutos de presión lenta en sienes y nuca.</p>
+                </li>
+
+                <li class="ritual-step glass-sheen" data-step="2">
+                  <div class="ritual-step__top">
+                    <span class="ritual-step__badge">Minuto 35 — 60 · Arquitectura &amp; Pulido</span>
+                    <span class="ritual-step__temp">Acero VG-10</span>
+                  </div>
+                  <h3>Corte estructural, secado orgánico y afinado final</h3>
+                  <p>Trazamos líneas base limpias, secamos respetando tu textura real y detallamos puntas en seco para garantizar caída ligera desde el primer día.</p>
+                </li>
+              </ol>
+            </div>
+
+            <div class="ritual-shell__viewer">
+              <div class="ritual-viewer glass-sheen" data-tilt>
+                <div class="ritual-viewer__hud">
+                  <span>TIEMPO EN SILLÓN: <strong id="session-timer">12 min</strong></span>
+                  <span>PROGRESO: <strong id="session-pct">25%</strong></span>
+                </div>
+
+                <div class="ritual-viewer__stage">
+                  <div class="ritual-slide is-visible" data-ritual-slide="0">
+                    <img
+                      class="ritual-slide__full"
+                      src="./assets/images/japanese-steel-rack.webp"
+                      alt="Colección de tijeras profesionales de acero japonés alineadas sobre madera de nogal"
+                      width="960"
+                      height="640"
+                    >
+                  </div>
+
+                  <div class="ritual-slide" data-ritual-slide="1">
+                    <img
+                      class="ritual-slide__full"
+                      src="./assets/images/apothecary-station.webp"
+                      alt="Frasco ámbar con gotero de aceite capilar y toallas blancas de algodón sobre tocador de madera"
+                      width="1024"
+                      height="683"
+                    >
+                  </div>
+
+                  <div class="ritual-slide" data-ritual-slide="2">
+                    <img
+                      class="ritual-slide__full"
+                      src="./assets/images/blowdry-finish.webp"
+                      alt="Secado final y revisión de caída luminosa en cabello rubio recién cortado"
+                      width="960"
+                      height="641"
+                    >
+                  </div>
+                </div>
+
+                <div class="ritual-viewer__progress" aria-hidden="true">
+                  <span id="session-bar"></span>
+                </div>
+
+                <p class="ritual-viewer__caption" id="session-note">
+                  Herramienta activa: <em>Peine de carbono y lectura de caída en seco</em>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. IMPECCABLE DELIGHT: DIAGNÓSTICO CAPILAR INTERACTIVO (Utilidad real específica de peluquería, sin gráficos dibujados, usando fotografía real) -->
+    <section class="section" id="diagnostico">
+      <div class="wrap consult-grid">
+        <div class="consult-card glass-panel glass-sheen" data-reveal>
+          <div class="consult-card__head">
+            <h2 class="consult-card__title">Diagnóstico rápido antes de reservar</h2>
+            <p>Selecciona tu tipo de hebra y lo que buscas lograr hoy. Te recomendamos el servicio exacto, el tiempo real en sillón y el presupuesto cerrado.</p>
+          </div>
+
+          <div class="consult-controls">
+            <div class="consult-group" role="group" aria-label="Tu textura natural">
+              <span class="consult-group__label">1. Tu textura natural</span>
+              <div class="consult-pills">
+                <button type="button" class="consult-pill is-active" data-texture="lacio" data-magnetic>Lacio o fino</button>
+                <button type="button" class="consult-pill" data-texture="ondulado" data-magnetic>Ondulado</button>
+                <button type="button" class="consult-pill" data-texture="rizado" data-magnetic>Rizado / Afro</button>
+              </div>
+            </div>
+
+            <div class="consult-group" role="group" aria-label="Tu objetivo principal">
+              <span class="consult-group__label">2. Qué quieres lograr</span>
+              <div class="consult-pills">
+                <button type="button" class="consult-pill is-active" data-goal="forma" data-magnetic>Dar forma y ligereza</button>
+                <button type="button" class="consult-pill" data-goal="luz" data-magnetic>Iluminar o matizar color</button>
+                <button type="button" class="consult-pill" data-goal="reparar" data-magnetic>Reparar resequedad</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="consult-result" id="consult-result" aria-live="polite">
+            <div class="consult-result__top">
+              <span class="consult-result__tag" id="rec-duration">60 min en sillón · Estilista Senior</span>
+              <strong class="consult-result__price" id="rec-price" data-assumed="precio">$780 MXN</strong>
+            </div>
+            <h3 id="rec-title">Corte de Precisión en Capas Invisibles</h3>
+            <p id="rec-desc">
+              Ideal para cabello lacio o fino que pierde volumen a mediodía. Trabajamos despunte interno sin adelgazar las puntas para ganar cuerpo natural.
+            </p>
+            <button type="button" class="btn btn--primary consult-result__cta" id="rec-apply-btn" data-magnetic>
+              Cargar este diagnóstico en mi WhatsApp
+            </button>
+          </div>
+        </div>
+
+        <!-- Columna fotográfica del Estudio en la Juárez (100% fotos de stock reales) -->
+        <div class="studio-showcase" data-reveal>
+          <div class="studio-photo-main glass-panel glass-sheen" data-tilt>
+            <div class="studio-photo-main__frame" data-develop>
+              <img
+                src="./assets/images/salon-daylight-chairs.webp"
+                alt="Hilera de sillones de peluquería iluminados por un gran ventanal con plantas naturales"
+                width="678"
+                height="1024"
+                loading="lazy"
+              >
+            </div>
+            <div class="studio-photo-main__caption">
+              <strong>Luz de norte todo el día</strong>
+              <span>Vemos el tono real de tu cabello sin focos amarillos que distorsionen el color.</span>
+            </div>
+          </div>
+
+          <div class="studio-subgrid" id="estudio">
+            <div class="studio-mini glass-panel glass-sheen">
+              <img
+                src="./assets/images/thermal-brushes.webp"
+                alt="Cepillos térmicos profesionales limpios listos para brushing"
+                width="1024"
+                height="683"
+                loading="lazy"
+              >
+              <div>
+                <h3>Esterilización UV</h3>
+                <p>Cada peine, cepillo y tijera se esteriliza entre cita y cita.</p>
+              </div>
+            </div>
+
+            <div class="studio-mini glass-panel glass-sheen">
+              <img
+                src="./assets/images/barber-ritual-tools.webp"
+                alt="Brocha clásica, navaja de acero y peines sobre paño oscuro en estación de barbería"
+                width="960"
+                height="640"
+                loading="lazy"
+              >
+              <div>
+                <h3>Café o Té en Sillón</h3>
+                <p>Infusión de manzanilla o café filtrado incluido en tu visita.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. BITÁCORA DE SILLÓN (Notas reales de experiencia de servicio, sin métricas infladas) -->
+    <section class="section" id="notas">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 class="section-title" data-reveal>Lo que valoran quienes se sientan aquí</h2>
+          <div class="reviews-toolbar" data-reveal>
+            <div class="reviews-score glass-panel">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <strong>Demo Editorial</strong>
+              <span>· Citas puntuales</span>
+            </div>
+            <div class="reviews-arrows">
+              <button class="icon-btn glass-panel" type="button" id="rev-prev" aria-label="Nota anterior" data-magnetic>←</button>
+              <button class="icon-btn glass-panel" type="button" id="rev-next" aria-label="Siguiente nota" data-magnetic>→</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-rail" id="reviews-track">
+          <article class="review-card glass-panel glass-sheen" data-reveal>
+            <div class="review-card__top">
+              <span class="review-card__pill">Corte en Rulos · Sábado</span>
+              <span class="stars" aria-label="Cinco estrellas">★★★★★</span>
+            </div>
+            <blockquote>
+              “Por primera vez me cortaron los rizos en seco respetando el encogimiento real de cada mecha. Llevo un mes lavándolo en casa y se acomoda solo sin crema pesada.”
+            </blockquote>
+            <footer>
+              <strong>Valeria Montes</strong>
+              <span>Corte Escultural + Hidratación</span>
+            </footer>
+          </article>
+
+          <article class="review-card glass-panel glass-sheen" data-reveal>
+            <div class="review-card__top">
+              <span class="review-card__pill">Color Botánico · Jueves</span>
+              <span class="stars" aria-label="Cinco estrellas">★★★★★</span>
+            </div>
+            <blockquote>
+              “Salir de un salón de color sin olor a químico fuerte y con el cuero cabelludo tranquilo no tiene precio. El baño de brillo dejó mi castaño como espejo.”
+            </blockquote>
+            <footer>
+              <strong>Camila Elizondo</strong>
+              <span>Gloss Botánico &amp; Sellado</span>
+            </footer>
+          </article>
+
+          <article class="review-card glass-panel glass-sheen" data-reveal>
+            <div class="review-card__top">
+              <span class="review-card__pill">Sastrería a Tijera · Martes</span>
+              <span class="stars" aria-label="Cinco estrellas">★★★★★</span>
+            </div>
+            <blockquote>
+              “Cero ruido de secadoras encimadas y cero espera. El corte completo a tijera crece parejo hasta la sexta semana y la toalla caliente de cedro te reinicia el día.”
+            </blockquote>
+            <footer>
+              <strong>Rodrigo Castañeda</strong>
+              <span>Sastrería Clásica &amp; Barba</span>
+            </footer>
+          </article>
+
+          <article class="review-card glass-panel glass-sheen" data-reveal>
+            <div class="review-card__top">
+              <span class="review-card__pill">Balayage · Viernes</span>
+              <span class="stars" aria-label="Cinco estrellas">★★★★★</span>
+            </div>
+            <blockquote>
+              “Me explicaron con honestidad hasta qué tono podía aclarar en una sola sesión sin dañar mi fibra. La luz de los ventanales permite ver el matiz exacto.”
+            </blockquote>
+            <footer>
+              <strong>Elena Villaseñor</strong>
+              <span>Balayage a Mano Alzada</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CINTA EDITORIAL CON BOTÓN DE PAUSA ACCESIBLE (Taste-skill loop-pause rule) -->
+    <div class="wrap">
+      <div class="marquee-wrap glass-panel">
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee__track" id="marquee-track">
+            <span>CORTE EN SECO ARQUITECTÓNICO</span>
+            <span>COLORACIÓN SIN AMONÍACO</span>
+            <span>ACERO JAPONÉS VG-10</span>
+            <span>ATENCIÓN UNO A UNO SIN ESPERA</span>
+            <span>RETOQUE DE FLECO DE CORTESÍA</span>
+            <span>LUZ NATURAL DE NORTE</span>
+            <span>CORTE EN SECO ARQUITECTÓNICO</span>
+            <span>COLORACIÓN SIN AMONÍACO</span>
+            <span>ACERO JAPONÉS VG-10</span>
+            <span>ATENCIÓN UNO A UNO SIN ESPERA</span>
+            <span>RETOQUE DE FLECO DE CORTESÍA</span>
+            <span>LUZ NATURAL DE NORTE</span>
+          </div>
+        </div>
+        <button type="button" class="marquee-pause" id="marquee-pause" aria-pressed="false" aria-label="Pausar cinta informativa">
+          Pausar
+        </button>
+      </div>
+    </div>
+
+    <!-- 9. AGENDA & VISITA (Taste-skill rule 9: calle y colonia sin números postales inventados ni teléfonos reales, contacto demo limpio) -->
+    <section class="section" id="agenda">
+      <div class="wrap visit-grid">
+        <div class="visit-info" data-reveal>
+          <h2 class="section-title">Reserva tu sillón sin filas ni anticipos complejos</h2>
+          <p class="visit-info__lead">
+            Trabajamos por cita para dedicarte la hora completa. Si solo pasas por un retoque de fleco o contorno de nuca entre citas, avísanos diez minutos antes.
+          </p>
+
+          <div class="visit-cards">
+            <div class="info-box glass-panel glass-sheen">
+              <h3>Ubicación</h3>
+              <p>Calle Havre, Colonia Juárez<br>Cuauhtémoc, Ciudad de México</p>
+            </div>
+            <div class="info-box glass-panel glass-sheen" data-assumed="horario">
+              <h3>Horarios del Estudio</h3>
+              <p>Martes a Viernes: 10:00 – 20:00<br>Sábados: 9:30 – 18:30<br><em>Dom y Lun: Descanso del equipo</em></p>
+            </div>
+            <div class="info-box glass-panel glass-sheen">
+              <h3>Política de Puntualidad</h3>
+              <p>Tolerancia de 15 minutos por respeto a la siguiente persona agendada. Reprogramación libre con 4 h de aviso.</p>
+            </div>
+            <div class="info-box glass-panel glass-sheen">
+              <h3>Estacionamiento &amp; Bici</h3>
+              <p>Rack interior para bicicletas frente a recepción y parquímetro disponible sobre toda la cuadra.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="wa-card glass-panel glass-sheen" id="agenda-card" data-reveal>
+          <div class="wa-card__header">
+            <span class="wa-card__badge">Recepción directa del estudio</span>
+            <span class="wa-card__chip">Demo Interactiva</span>
+          </div>
+
+          <h3>Solicitud de Cita Rápida</h3>
+          <p id="wa-order-summary">
+            Usa el diagnóstico de arriba, toca cualquier servicio de la carta o elige un horario preferido aquí abajo:
+          </p>
+
+          <div class="wa-presets" role="group" aria-label="Opciones rápidas de cita">
+            <button type="button" class="wa-preset is-selected" data-msg="Hola Navaja & Lino, me gustaría agendar un Corte de Autor esta semana por la tarde.">
+              Agendar Corte de Autor esta semana
+            </button>
+            <button type="button" class="wa-preset" data-msg="Hola Navaja & Lino, quiero cotizar y agendar valoración para Color / Balayage sin amoníaco.">
+              Valoración para Color o Balayage
+            </button>
+            <button type="button" class="wa-preset" data-msg="Hola Navaja & Lino, ¿tienen espacio hoy para Sastrería a Tijera y Ritual de Barba?">
+              Espacio hoy para Barbería &amp; Tijera
+            </button>
+          </div>
+
+          <a class="btn btn--wa" href="#agenda-card" data-wa-trigger="Tarjeta de agenda" data-magnetic>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21" />
+              <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1" />
+            </svg>
+            <span id="wa-btn-label">Confirmar disponibilidad por WhatsApp</span>
+          </a>
+
+          <p class="wa-card__hint">Demo lista para conectar el WhatsApp oficial del salón · <code>citas@navajaylino.example</code></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Botón flotante discreto de Cita Rápida -->
+  <button class="wa-float" type="button" data-wa-trigger="Botón flotante" aria-label="Agendar cita por WhatsApp (Demo)" data-magnetic>
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21" />
+      <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1" />
+    </svg>
+    <span class="wa-float__label">Agendar cita</span>
+  </button>
+
+  <!-- Toast de vista previa del mensaje -->
+  <div class="wa-toast" id="wa-toast" role="status" aria-live="polite" hidden>
+    <div class="wa-toast__content">
+      <p class="wa-toast__title">Solicitud de cita lista (Modo Demo)</p>
+      <p class="wa-toast__body" id="wa-toast-msg">Mensaje preparado.</p>
+      <p class="wa-toast__meta">Al poner el número del negocio en <code>main.js</code>, abrirá WhatsApp directo con este resumen.</p>
+    </div>
+    <button class="wa-toast__close" type="button" id="wa-toast-close">Cerrar</button>
+  </div>
+
+  <!-- Footer con una sola línea limpia de licencias fotográficas (Taste-skill rule 1) -->
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="site-foot__shell glass-panel glass-sheen">
+        <div class="site-foot__top">
+          <div>
+            <p class="site-foot__tagline">Arquitectura capilar para la vida diaria</p>
+            <p class="site-foot__brand">NAVAJA &amp; LINO</p>
+          </div>
+          <div class="site-foot__cols">
+            <div>
+              <h3>ESTUDIO</h3>
+              <p>Calle Havre, Col. Juárez<br>Ciudad de México</p>
+            </div>
+            <div>
+              <h3>HORARIOS</h3>
+              <p data-assumed="horario">Mar – Sáb · 10:00 a 20:00</p>
+            </div>
+            <div>
+              <h3>NAVEGACIÓN</h3>
+              <p><a href="#top">Volver al inicio ↑</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="site-foot__bottom">
+          <span>© 2026 Navaja &amp; Lino · Web Demo de Peluquería de Autor.</span>
+          <span>Fotografías de stock bajo licencia abierta: Rawpixel (CC0), Candace McDaniel &amp; Nick Demou / StockSnap (CC0), Pittigrilli &amp; geehairimages / Wikimedia Commons (CC BY-SA 4.0 / CC BY 2.0).</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js" defer></script>
+  <script src="./main.js" defer></script>
+</body>
+</html>
